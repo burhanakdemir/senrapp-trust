@@ -13,6 +13,7 @@ SENRAPP welcomes good-faith security research on the official products listed in
 
 - Public security summary: https://senrapp.com/guvenlik.html  
 - Operator identity: https://senrapp.com/hakkimizda.html  
+- Privacy notice: https://senrapp.com/gizlilik.html  
 - `security.txt`: https://senrapp.com/.well-known/security.txt  
 
 We do **not** publish full internal audit reports by default. If an independent assessment summary is released later, it will be linked from the security page with date and scope.

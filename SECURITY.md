@@ -6,9 +6,12 @@
 |---------|---------|--------|
 | SENRAPP Android | Google Play (`com.senrappmobile`) | Official channel only |
 | SENRAPP iOS | App Store (id `6819724219`) | Official channel only |
+| Web companion | https://web.senrapp.com | Optional web access |
 | Public website | https://senrapp.com | Static trust / legal pages |
 
-Unofficial APKs, sideloads, or third-party stores are **out of scope** and unsupported.
+Features inside the official SENRAPP app are covered by this policy, including Messages, Calls, SENRAPPLIVE, Buy & Sell (Market), Travel, Map / Tracking / Tasks, and Conversion.
+
+Unofficial APKs, sideloads, or third-party stores are **out of scope** and unsupported. There is no separate SENRAPPLIVE app; any app distributed under that name is not official.
 
 ## Reporting a vulnerability
 
@@ -17,7 +20,7 @@ Subject prefix: `[SECURITY]`
 
 Please include:
 
-1. Affected surface (app version / store build, website URL, or API behaviour you observed)  
+1. Affected surface (app version / store build, feature such as Messages, SENRAPPLIVE or Buy & Sell, website URL, or API behaviour you observed)  
 2. Steps to reproduce (proof-of-concept preferred)  
 3. Impact assessment (confidentiality / integrity / availability)  
 4. Whether you plan public disclosure and your preferred timeline  
@@ -43,6 +46,8 @@ If you make a good-faith effort to avoid privacy violations, service disruption,
 
 - Reports from automated scanners with no demonstrated impact  
 - Missing security headers on third-party CDNs we do not control  
+- Issues on third-party travel, payment, or app store websites  
+- Abusive user content or fraudulent listings (use the in-app report tools instead)  
 - Theoretical issues without a practical attack path  
 - CSAM, fraud facilitation, or any illegal content requests (zero tolerance)
 
